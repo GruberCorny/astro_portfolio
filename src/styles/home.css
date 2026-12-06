@@ -254,7 +254,7 @@
 }
 
 .project-nav img {
-    transform: scale(1.25);
+    transform: scale(1.5);
 }
 
 :root[data-theme="dark"] .project-nav img {
