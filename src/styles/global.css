@@ -19,6 +19,11 @@
     font-display: swap;
 }
 
+* {
+    widows: 2;
+    orphans: 2;
+}
+
 /* ── Organic Tech Design System ── */
 :root {
     /* Brand Colors */
