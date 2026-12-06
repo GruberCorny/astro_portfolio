@@ -37,6 +37,8 @@ import guitarIcon from "../../assets/logos/guitar.svg";
 import gamepadIcon from "../../assets/logos/gamepad-2.svg";
 import bookTextIcon from "../../assets/logos/book-text.svg";
 import settingsIcon from "../../assets/logos/settings.svg";
+import projectArrowLeft from "../../assets/google_svgs/arrow_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg";
+import projectArrowRight from "../../assets/google_svgs/arrow_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg";
 
 const projects: Array<{
 	category: string;
@@ -131,7 +133,7 @@ const projects: Array<{
 				type="button"
 				aria-label="Vorheriges Projekt"
 			>
-				&#8249;
+				<Image src={projectArrowLeft} alt="" width={24} height={24} />
 			</button>
 
 			<div class="project-showcase-stage" id="project-showcase-stage">
@@ -178,7 +180,7 @@ const projects: Array<{
 				type="button"
 				aria-label="Nächstes Projekt"
 			>
-				&#8250;
+				<Image src={projectArrowRight} alt="" width={24} height={24} />
 			</button>
 		</div>
 	</section>
